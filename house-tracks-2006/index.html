@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>House Tracks 2006 | Housefreak</title>
+    <meta
+      name="description"
+      content="Explore House Tracks 2006 on Housefreak: a curated throwback collection of standout house, electro house, deep house, and summer house tracks."
+    />
+    <meta property="og:title" content="House Tracks 2006 | Housefreak" />
+    <meta
+      property="og:description"
+      content="A curated throwback collection of important house tracks from 2006."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://housefreak.de/house-tracks-2006/" />
+    <meta property="og:image" content="https://housefreak.de/favicon.svg" />
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="../css/style.css?v=3" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="site-header">
+        <a class="brand" href="../index.html">Housefreak</a>
+        <nav class="site-nav" aria-label="Primary">
+          <a href="../index.html">Home</a>
+          <a href="index.html" aria-current="page">2006</a>
+          <a href="../about.html">About</a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="panel archive-header">
+          <p class="eyebrow">Year Archive</p>
+          <h1>House Tracks 2006</h1>
+          <p class="lead">
+            2006 had that rare balance of glossy crossover records, tougher
+            electro pressure, and deeper tracks built for later hours. This is a
+            personal cut through the year: records that felt huge, records that
+            felt cool, and records that still carry the mood of that moment.
+          </p>
+        </section>
+
+        <section class="panel archive-browser" aria-labelledby="archive-browser-title">
+          <div class="archive-toolbar">
+            <div>
+              <p class="section-label">Browse The Selection</p>
+              <h2 id="archive-browser-title">All 2006 tracks in one view</h2>
+            </div>
+
+            <div class="archive-controls" aria-label="Track controls">
+              <div class="filter-bar" id="filter-bar" aria-label="Category filters">
+                <button class="filter-chip is-active" type="button" data-filter="all">
+                  All
+                </button>
+                <button class="filter-chip" type="button" data-filter="housefreak-picks">
+                  Housefreak Picks
+                </button>
+                <button class="filter-chip" type="button" data-filter="best-house-tracks">
+                  Best House Tracks
+                </button>
+                <button class="filter-chip" type="button" data-filter="electro-house-2006">
+                  Electro House
+                </button>
+                <button class="filter-chip" type="button" data-filter="deep-house-2006">
+                  Deep House
+                </button>
+                <button class="filter-chip" type="button" data-filter="summer-house-2006">
+                  Summer House
+                </button>
+              </div>
+
+              <label class="sort-control">
+                <span>Sort</span>
+                <select id="sort-select" name="sort">
+                  <option value="curated">Curated order</option>
+                  <option value="artist">Artist A-Z</option>
+                </select>
+              </label>
+            </div>
+          </div>
+
+          <div id="results-meta" class="results-meta" aria-live="polite"></div>
+
+          <section
+            id="tracks-root"
+            class="track-grid"
+            aria-live="polite"
+            aria-busy="true"
+          >
+            <div class="track-card track-card-placeholder">
+              <p>Opening the 2006 selection...</p>
+            </div>
+          </section>
+        </section>
+
+        <noscript>
+          <section class="panel status-message">
+            <p>The listening section is not available in this browser right now.</p>
+          </section>
+        </noscript>
+      </main>
+
+      <footer class="site-footer">
+        <p>
+          Continue exploring at <a href="../index.html">Housefreak Home</a> or
+          read more <a href="../about.html">about the project</a>.
+        </p>
+      </footer>
+    </div>
+
+    <script src="../js/render-tracks.js?v=3" defer></script>
+  </body>
+</html>
